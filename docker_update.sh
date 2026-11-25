@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 workFolder=/c/Work/
 url=https://download.docker.com/win/static/stable/x86_64/
-regex="(?<=>)docker-(.+).zip(?=<\/a>)"
+regex="(?<=>)docker-\d(.+).zip(?=<\/a>)"
 
 pwdFolder=$(pwd)/
 cd $workFolder || exit
